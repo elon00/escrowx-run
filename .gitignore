@@ -1,6 +1,8 @@
-﻿target/
-*.exe
-*.pdb
-
-out/
-cache/
+﻿node_modules/
+dist/
+target/
+.cache/
+*.log
+.env
+.DS_Store
+Thumbs.db
